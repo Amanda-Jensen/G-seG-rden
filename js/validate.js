@@ -53,7 +53,8 @@ form.addEventListener("submit", function (event) {
 
     //if all good neden under går igenem
     else {
-        form.submit()
+        form.submit();
+        window.location.href = "kontakt_sucess.html";
     }
 
 })
