@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="da-dk">
+<!-- spog virker kun hvis jeg satte den til da-dk -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hvilket ophold vil du vælge?</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ophold.css">
+
+    <link rel="shortcut icon" href="img/logo_goose.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="img/logo_goose.png">
+
+    <script src="js/toggle.js" defer></script>
+</head>
+
+<body>
+    <header class="header" id="up">
+        <nav class="header__menu">
+            <div class="header__imgholder">
+                <a href="index.html"><img src="img/logo_goose.png" alt="GåseGården" class="header__img"></a>
+            </div>
+            <button class="header__toggle" type="button" aria-label="Åbn eller luk navigation" aria-expanded="false">
+                ☰
+            </button>
+            <ul class="header__ul">
+                <li class="header__list"><a href="index.html" class="header__link">Hjem</a></li>
+                <li class="header__list"><a href="aboutus.html" class="header__link">Om os</a></li>
+                <li class="header__list"><a href="ophold.html" class="header__link header__link--chosen">Ophold</a></li>
+                <li class="header__list"><a href="kontakt.html" class="header__link header__link--green">Kontakt</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="title">
+            <h1 class="title__h1">Hvilket ophold ønsker du?</h1>
+        </section>
+
+        <section class="ophold">
+            <div class="ophold__box">
+                <div class="ophold__farve">
+                    <h2 class="pakke__titel">
+                        Sølv Pakke
+                    </h2>
+                    <hr class="ophold__hr">
+                    <p class="ophold__text">Roommate</p>
+                    <p class="ophold__text">God udsigt</p>
+                    <p class="ophold__text">Delt TV</p>
+                    <p class="ophold__text">Standard værelse</p>
+                    <p class="ophold__text">Stueetage</p>
+
+                    <h3 class="ophold__pris">12.000 kr. <span class="ophold__span">/ mdr</span></h3>
+                    <a href="ophold_valg.html?ophold=silver" class="ophold__link">Vælg denne</a>
+                </div>
+            </div>
+
+            <div class="ophold__box ophold__box--diamond">
+                <div class="ophold__farve ophold__farve--diamond">
+                    <h2 class="pakke__titel">
+                        Diamant Pakke
+                    </h2>
+                    <hr class="ophold__hr">
+                    <p class="ophold__text">Alene værelse</p>
+                    <p class="ophold__text">Altan</p>
+                    <p class="ophold__text">God udsigt</p>
+                    <p class="ophold__text">Eget TV</p>
+                    <p class="ophold__text">Større værelse</p>
+                    <p class="ophold__text">Anden etage</p>
+
+                    <h3 class="ophold__pris ophold__pris--pad">15.000 kr. <span class="ophold__span">/ mdr</span></h3>
+                    <a href="ophold_valg.html?ophold=diamond" class="ophold__link">Vælg denne</a>
+                </div>
+            </div>
+
+            <div class="ophold__box ophold__box--gold">
+                <div class="ophold__farve ophold__farve--gold">
+                    <h2 class="pakke__titel">
+                        Guld Pakke
+                    </h2>
+                    <hr class="ophold__hr">
+                    <p class="ophold__text">Alene værelse</p>
+                    <p class="ophold__text">God udsigt</p>
+                    <p class="ophold__text">Eget TV</p>
+                    <p class="ophold__text">Standard værelse</p>
+                    <p class="ophold__text">Første etage</p>
+
+                    <h3 class="ophold__pris">13.500 kr. <span class="ophold__span">/ mdr</span></h3>
+                    <a href="ophold_valg.html?ophold=gold" class="ophold__link">Vælg denne</a>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="pictures">
+            <h2 class="hide">validattor-w3-fix</h2>
+            <div class="pic__grid">
+                <img src="img/ophold/garden.webp" alt="Vores smukke have" class="pic">
+                <img src="img/ophold/goose.webp" alt="Gåse Gårdens helt egne gæs" class="pic">
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="goupbtn">
+            <a href="#up"><img src="img/goupbtn.png" alt="Klik på mig for at komme op" class="upbtn"></a>
+        </div>
+
+        <div class="footer">
+
+
+            <article class="footer__holder">
+                <h2 class="hide">validattor-w3-fix</h2>
+                <div class="footer__info">
+                    <img src="img/location.png" alt="Google maps" class="footer__img">
+                    <a href="https://www.google.com/maps/place/Roskilde+Tekniske+Skole/@55.6263352,12.0878438,662m/data=!3m1!1e3!4m6!3m5!1s0x46525fe8d848f9b1:0x6de3e36730728646!8m2!3d55.625899!4d12.088984!16s%2Fg%2F1hf_w5yy4?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank" class="footer__link">Gåse Gården 1, 4040 Himmelby</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/phone.png" alt="Phone number" class="footer__img">
+                    <a href="https://en.wikipedia.org/wiki/Telephone_numbers_in_Denmark" target="_blank"
+                        class="footer__link">+45 00 00 00 00</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/mail.png" alt="Email us" class="footer__img">
+                    <a href="https://www.microsoft.com/da-dk/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook?market=dk"
+                        target="_blank" class="footer__link">GåseGården@gmail.com</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/facebook.png" alt="Our facebook" class="footer__img">
+                    <a href="https://www.facebook.com/?locale=da_DK" target="_blank" class="footer__link">GåseGården</a>
+                </div>
+            </article>
+
+            <figure class="footer__logoholder">
+                <img src="img/logo_goose.png" alt="Logo" class="footer__logo">
+            </figure>
+        </div>
+    </footer>
+
+</body>
+
+</html>

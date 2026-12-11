@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="da-dk">
+<!-- spog virker kun hvis jeg satte den til da-dk -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kontakt.css">
+    <link rel="stylesheet" href="css/kontakt_formular.css">
+
+    <link rel="shortcut icon" href="img/logo_goose.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="img/logo_goose.png">
+
+    <script src="js/toggle.js" defer></script>
+    <script src="js/validate.js" defer></script>
+</head>
+
+<body>
+    <header class="header" id="up">
+        <nav class="header__menu">
+            <div class="header__imgholder">
+                <a href="index.html"><img src="img/logo_goose.png" alt="GåseGården" class="header__img"></a>
+            </div>
+            <button class="header__toggle" type="button" aria-label="Åbn eller luk navigation" aria-expanded="false">
+                ☰
+            </button>
+            <ul class="header__ul">
+                <li class="header__list"><a href="index.html" class="header__link">Hjem</a></li>
+                <li class="header__list"><a href="aboutus.html" class="header__link">Om os</a></li>
+                <li class="header__list"><a href="ophold.html" class="header__link">Ophold</a></li>
+                <li class="header__list"><a href="kontakt.html" class="header__link header__link--green">Kontakt</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="contact__form" id="down">
+            <form action="kontakt_sucess.html" method="post" id="form" class="form" novalidate>
+
+                <div class="group">
+
+                    <fieldset class="field">
+                        <label for="full_name" class="uppertext">Fulde navn</label>
+                        <input class="type__text" type="text" name="full_name" id="full_name" placeholder="Jens Jensen">
+
+                        <label for="mobil" class="uppertext">Telefon nummer</label>
+                        <input class="type__text" type="tel" name="mobil" id="mobil" placeholder="+45 00 00 00 00">
+
+                        <label for="email" class="uppertext">Email</label>
+                        <input class="type__text" type="email" name="email" id="email" placeholder="eksempel@gmail.com">
+
+                        <label for="adress" class="uppertext">Adresse</label>
+                        <input class="type__text" type="text" name="adress" id="adress"
+                            placeholder="Andevej 1, 0000 Andeby">
+                    </fieldset>
+
+                </div>
+
+                <div class="error-div" id="error-div"></div>
+
+                <fieldset class="btn-field">
+                    <button class="btn">Send</button>
+                </fieldset>
+
+            </form>
+
+        </div>
+
+        <section class="dropdown__question">
+            <h1 class="hide">validattor-w3-fix</h1>
+            <details class="dropdown__details">
+                <summary class="dropdown__summary">Er mad inkluderet?</summary>
+                <p class="dropdown__text">
+                    Ja mad, vand og alle andre ting er inkluderet i din pakke som du køber, vi ar kun valgt at skrive de
+                    ting kan være anderledes hvis du køber en pakke frem fra en anden!
+                </p>
+            </details>
+
+            <details class="dropdown__details">
+                <summary class="dropdown__summary">Hvilke aktiviteter er der?</summary>
+                <p class="dropdown__text">
+                    Vi har før lavet disse aktiviteter: Maler dag (Alle får en hvid dragt på og må male på hinnanden og
+                    sig selv), Gå ture (Hvor vi blandt andet har været i tiovli, bakken, den tyske grænse, natur parker,
+                    skoven og zoo), Familie dag (Dette består af en aftalt hverdag eller weekend hvor der bliver
+                    konkurrancer for familien at deltage i sammen med dem fra plejehjemmet, og hygge tid efter med kun
+                    dig og din familie). Vi har mange nye aktiviteter som bliver forslået og vi snakker om hver måned.
+                    Hvis du har en ide så bare kom til os med den!
+                </p>
+            </details>
+
+            <details class="dropdown__details">
+                <summary class="dropdown__summary">Hvornår kan familie besøge?</summary>
+                <p class="dropdown__text">
+                    Familie kan besøge fra kl 09:00 til kl 16:30 på normale hverdage som ikke er en aftalt familie dag.
+                    I weekenden kan de besøge fra kl 09:00 til 21:00. Andre aftaler som at den fra plejehjemmet skal med
+                    familie ud og lave noget er altid velkommen, og dermed andre tider kan aftales.
+                </p>
+            </details>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="goupbtn">
+            <a href="#up"><img src="img/goupbtn.png" alt="Klik på mig for at komme op" class="upbtn"></a>
+        </div>
+
+        <div class="footer">
+
+
+            <article class="footer__holder">
+                <h1 class="hide">validattor-w3-fix</h1>
+                <div class="footer__info">
+                    <img src="img/location.png" alt="Google maps" class="footer__img">
+                    <a href="https://www.google.com/maps/place/Roskilde+Tekniske+Skole/@55.6263352,12.0878438,662m/data=!3m1!1e3!4m6!3m5!1s0x46525fe8d848f9b1:0x6de3e36730728646!8m2!3d55.625899!4d12.088984!16s%2Fg%2F1hf_w5yy4?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank" class="footer__link">Gåse Gården 1, 4040 Himmelby</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/phone.png" alt="Phone number" class="footer__img">
+                    <a href="https://en.wikipedia.org/wiki/Telephone_numbers_in_Denmark" target="_blank"
+                        class="footer__link">+45 00 00 00 00</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/mail.png" alt="Email us" class="footer__img">
+                    <a href="https://www.microsoft.com/da-dk/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook?market=dk"
+                        target="_blank" class="footer__link">GåseGården@gmail.com</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/facebook.png" alt="Our facebook" class="footer__img">
+                    <a href="https://www.facebook.com/?locale=da_DK" target="_blank" class="footer__link">GåseGården</a>
+                </div>
+            </article>
+
+            <figure class="footer__logoholder">
+                <img src="img/logo_goose.png" alt="Logo" class="footer__logo">
+            </figure>
+        </div>
+    </footer>
+
+</body>
+
+</html>

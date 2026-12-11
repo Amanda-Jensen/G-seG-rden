@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="da-dk">
+<!-- spog virker kun hvis jeg satte den til da-dk -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GåseGården</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/toggle.js" defer></script>
+    <script src="js/slider.js" defer></script>
+
+    <link rel="shortcut icon" href="img/logo_goose.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="img/logo_goose.png">
+</head>
+
+<body>
+    <header class="header" id="up">
+        <nav class="header__menu">
+            <div class="header__imgholder">
+                <a href="index.html"><img src="img/logo_goose.png" alt="GåseGården" class="header__img"></a>
+            </div>
+            <button class="header__toggle" type="button" aria-label="Åbn eller luk navigation" aria-expanded="false">
+                ☰
+            </button>
+            <ul class="header__ul">
+                <li class="header__list"><a href="index.html" class="header__link header__link--chosen">Hjem</a></li>
+                <li class="header__list"><a href="aboutus.html" class="header__link">Om os</a></li>
+                <li class="header__list"><a href="ophold.html" class="header__link">Ophold</a></li>
+                <li class="header__list"><a href="kontakt.html" class="header__link header__link--green">Kontakt</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article class="main__title">
+            <h1 class="main__h1">Gåse Gården</h1>
+        </article>
+
+        <section class="slider">
+            <h2 class="hide">validattor-w3-fix</h2>
+            <!-- billederne -->
+
+            <div class="slider__slide">
+                <img src="img/forsideimg/galleri/bingochess.jpg" alt="skov natur" class="slider__image">
+            </div>
+
+            <div class="slider__slide">
+                <img src="img/forsideimg/galleri/caregiver.jpg" alt="sun rise" class="slider__image">
+            </div>
+
+            <div class="slider__slide">
+                <img src="img/forsideimg/galleri/chess.jpg" alt="blå tåge" class="slider__image">
+            </div>
+
+            <div class="slider__slide">
+                <img src="img/forsideimg/galleri/frisbee.jpg" alt="skov sol ramt" class="slider__image">
+            </div>
+
+            <div class="slider__slide">
+                <img src="img/forsideimg/galleri/sitting.jpg" alt="skov vand område" class="slider__image">
+            </div>
+
+            <div class="slider__slide">
+                <img src="img/forsideimg/galleri/tour.jpg" alt="skov vand område" class="slider__image">
+            </div>
+
+            <div class="slider__slide">
+                <img src="img/forsideimg/galleri/water.jpg" alt="skov vand område" class="slider__image">
+            </div>
+
+            <!-- knapper til forrige og næste -->
+
+            <button class="slider__prev">&lt;</button>
+            <button class="slider__next">&gt;</button>
+
+            <!-- indikator cirkler tilføjes dynamisk -->
+
+            <div class="slider__dots"></div>
+
+        </section>
+
+        <article class="info__grid">
+            <h2 class="hide">validattor-w3-fix</h2>
+            <img src="img/forsideimg/hotel.jpg" alt="Plejehjemmet" class="info__img">
+            <div class="info__textbox">
+                <p class="info__text">Gåse Gården ligger et rigtigt godt placeret sted iforhold til offenlig transport,
+                    oplevelser
+                    og har nok den bedste udsigt frem fra andre plejehjem.
+                </p>
+                <p class="info__text">Har du nogen sinde tænkt over hvilket plejehjem du ville vælge men blev ved med
+                    kun at finde noget der fik dig til at føle sig gammel? Så er Gåse Gården faktisk lige noget for dig!
+                </p>
+                <p class="info__text info__text--gone">Her på Gåse Gården har vi plads til alle. Vi går op i at der
+                    holdes et stærkt fællesskab og derudover at alle kan blive ved med at opleve nye ting, måske endda
+                    udvikle sig lidt. Vi syntes at det er vigtigt at opleve nye ting men der er stadig masser af pauser
+                    og ingen tvag til noget.</p>
+                <p class="info__text info__text--gone">
+                    Vi håber at du vælger Gåde Gården som enten dit eget plejehjem, eller måske tænker dine forældre og
+                    bedsteforældre bo hos os!</p>
+
+            </div>
+        </article>
+
+        <section class="cards__grid">
+            <h2 class="hide">validattor-w3-fix</h2>
+            <div class="card">
+                <img src="img/forsideimg/earth.png" alt="Jordklode" class="card__img">
+                <p class="card__title">Forståelse</p>
+            </div>
+
+            <div class="card card--blue">
+                <img src="img/forsideimg/users.png" alt="Fællesskab" class="card__img">
+                <p class="card__title">Fællesskab</p>
+            </div>
+
+            <div class="card card--pink">
+                <img src="img/forsideimg/heart.png" alt="Hjerte" class="card__img">
+                <p class="card__title">Tålmodighed</p>
+            </div>
+        </section>
+        <article class="cards__textgrid">
+            <h2 class="hide">validattor-w3-fix</h2>
+            <p class="card__text">På Gåse Gården går vi meget op i at vores beboer har det godt. At være på plejehjem
+                skal være en god oplevelse, og derfor har vi mest fokus på forståelse, fællesskab og tålmodighed her på
+                Gåse Gården. Har du lyst til at høre mere om os? Så klik på den sorte knap!</p>
+            <a href="aboutus.html" class="card__btn">Klik her for svar</a>
+        </article>
+
+    </main>
+
+    <footer>
+        <div class="goupbtn">
+            <a href="#up"><img src="img/goupbtn.png" alt="Klik på mig for at komme op" class="upbtn"></a>
+        </div>
+
+        <div class="footer">
+
+
+            <article class="footer__holder">
+                <h2 class="hide">validattor-w3-fix</h2>
+                <div class="footer__info">
+                    <img src="img/location.png" alt="Google maps" class="footer__img">
+                    <a href="https://www.google.com/maps/place/Roskilde+Tekniske+Skole/@55.6263352,12.0878438,662m/data=!3m1!1e3!4m6!3m5!1s0x46525fe8d848f9b1:0x6de3e36730728646!8m2!3d55.625899!4d12.088984!16s%2Fg%2F1hf_w5yy4?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank" class="footer__link">Gåse Gården 1, 4040 Himmelby</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/phone.png" alt="Phone number" class="footer__img">
+                    <a href="https://en.wikipedia.org/wiki/Telephone_numbers_in_Denmark" target="_blank"
+                        class="footer__link">+45 00 00 00 00</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/mail.png" alt="Email us" class="footer__img">
+                    <a href="https://www.microsoft.com/da-dk/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook?market=dk"
+                        target="_blank" class="footer__link">GåseGården@gmail.com</a>
+                </div>
+
+                <div class="footer__info">
+                    <img src="img/facebook.png" alt="Our facebook" class="footer__img">
+                    <a href="https://www.facebook.com/?locale=da_DK" target="_blank" class="footer__link">GåseGården</a>
+                </div>
+            </article>
+
+            <figure class="footer__logoholder">
+                <img src="img/logo_goose.png" alt="Logo" class="footer__logo">
+            </figure>
+        </div>
+    </footer>
+
+</body>
+
+</html>
